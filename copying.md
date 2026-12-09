@@ -167,6 +167,7 @@ _the openage authors_ are:
 | Jordan Sutton               | jsutCodes                   | jsutcodes à gmail dawt com                        |
 | Daniel Wieczorek            | Danio                       | danielwieczorek96 à gmail dawt com                |
 |                             | bytegrrrl                   | bytegrrrl à proton dawt me                        |
+|                             | hellvoid                    | hell à void dawt lan                              |
 | Nicolas Sanchez             | nicolassanchez02            | nicolasjpsanchez à gmail dawt com                 |
 | Manas Pradhan               | manas-maker                 | manasmpradhan5 à gmail dawt com                   |
 | Jason Lu                    | jasonlu, lugt               | lu.gt à 163 dawt com                               |
@@ -175,6 +176,7 @@ _the openage authors_ are:
 | Deniz Kökden                | denizkoekden                | koekdendeniz à gmail dawt com                     |
 | Sergey Bronnikov            | ligurio                     | estetus à gmail dawt com                          |
 | Nicolas Inostroza           | JotaJazz                    | 181486793+jotajazz à users dawt noreply dawt github dawt com |
+| Rene Turcios                | CloudCorpRecords            | 95189389+cloudcorprecords à users dawt noreply dawt github dawt com |
 
 If you're a first-time committer, add yourself to the above list. This is not
 just for legal reasons, but also to keep an overview of all those nicknames.
